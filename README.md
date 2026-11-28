@@ -1,7 +1,7 @@
 <div align="center"> 
 <Img src="https://files.catbox.moe/qpwxpg.png" width="--"%>
 
-rentry(not done) , c+h freely
+[rentry](https://rentry.co/detectivepearce) , c+h freely
 
 <!--
 **Iukepearce/Iukepearce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
